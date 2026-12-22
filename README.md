@@ -39,7 +39,6 @@ g++ -std=c++11 A1/cpp/A1_test.cpp -o a1_test && ./a1_test
 pytest -v A1/python/A1_test.py A2/A2_python/A2_test.py
 ```
 
-## License & Contact
+## Contact
 
-- **License:** See repository `LICENSE` file (if present); otherwise all rights reserved for educational/portfolio viewing.
 - **Author:** [Alireza Sepehri](https://github.com/AlirezasDev) · [LinkedIn](https://www.linkedin.com/in/alsep/) · [alsep.ir](https://alsep.ir)
