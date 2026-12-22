@@ -1,0 +1,22 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+TestResults/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# C / C++
+*.o
+*.exe
+*.out
+
+# Editors / OS
+.vscode/
+.DS_Store
+Thumbs.db
